@@ -8,8 +8,8 @@ IMAGE_TAG ?= latest
 GO := go
 GOFLAGS ?=
 LDFLAGS ?=
-GOLANGCI_LINT_VERSION ?= v2.12.2
-GOLANGCI_LINT = $(shell which golangci-lint 2>/dev/null)
+GOLANGCI_LINT_VERSION ?= v2.15.0
+GOLANGCI_LINT := $(BIN_DIR)/golangci-lint/$(GOLANGCI_LINT_VERSION)/golangci-lint
 GINKGO = $(shell which ginkgo 2>/dev/null)
 GOVULNCHECK = $(shell which govulncheck 2>/dev/null)
 
@@ -35,10 +35,11 @@ test-coverage:
 clean:
 	rm -rf $(BIN_DIR)/$(BINARY_NAME) coverage.out coverage.html
 
-install-lint:
-ifeq ($(GOLANGCI_LINT),)
-	$(GO) install github.com/golangci/golangci-lint/v2/cmd/golangci-lint@$(GOLANGCI_LINT_VERSION)
-endif
+install-lint: $(GOLANGCI_LINT)
+
+$(GOLANGCI_LINT): go.mod
+	# Versioned go install ignores this module; build lint with the same Go as the adapter.
+	GOTOOLCHAIN="$$($(GO) env GOVERSION)" GOBIN="$(abspath $(@D))" $(GO) install github.com/golangci/golangci-lint/v2/cmd/golangci-lint@$(GOLANGCI_LINT_VERSION)
 
 lint: install-lint
 	$(GOLANGCI_LINT) run ./...
