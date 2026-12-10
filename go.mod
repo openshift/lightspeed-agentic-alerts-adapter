@@ -9,7 +9,7 @@ require (
 	github.com/onsi/ginkgo/v2 v2.35.0
 	github.com/onsi/gomega v1.44.0
 	github.com/openshift/lightspeed-agentic-operator/api v0.0.0-20261208112845-70478d16f7ed
-	github.com/openshift/lightspeed-hub v0.0.0-20261119081252-4e87cc910bd4
+	github.com/openshift/lightspeed-hub v0.0.0-20261201012510-439b89fa53bc
 	github.com/prometheus/alertmanager v0.35.1
 	github.com/stretchr/testify v1.12.1
 	go.yaml.in/yaml/v4 v4.0.0
