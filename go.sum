@@ -126,8 +126,8 @@ github.com/onsi/ginkgo/v2 v2.36.0 h1:l8YMuxq4X1Pm4ePlMPUJEtctUbTiy+nsmqhAXMGDulY
 github.com/onsi/ginkgo/v2 v2.36.0/go.mod h1:kkLpw3y0uKVZHejGixkC77HvXTQt25F6RaUIKHQym4I=
 github.com/onsi/gomega v1.45.0 h1:xpeWdsohlUzRxFUutPre5uxBMq/Nf/P4WjkD652KCsc=
 github.com/onsi/gomega v1.45.0/go.mod h1:vBqSWf+GIMFRzr/kB1YAXm/6xEIPEBSUaxo2FuZUFRo=
-github.com/openshift/lightspeed-agentic-operator/api v0.0.0-20261208112845-70478d16f7ed h1:QHUpMHPBh9s4fg2eicyS9HE2uPk4i5EZlUsmjn0xVnY=
-github.com/openshift/lightspeed-agentic-operator/api v0.0.0-20261208112845-70478d16f7ed/go.mod h1:gsB1GE78deHvWdffELZxN6PuXrOTvpLEgxyD13ek7MQ=
+github.com/openshift/lightspeed-agentic-operator/api v0.0.0-20261209120511-7d64c848fd79 h1:zlw4v7zXqCR6P7c6f/FyPwO9xl+uKeNFelhvJkCS9iI=
+github.com/openshift/lightspeed-agentic-operator/api v0.0.0-20261209120511-7d64c848fd79/go.mod h1:QFqvvMwbfHsFC6txAejp/+jt3QnJkKq0iGfV/1djrCc=
 github.com/openshift/lightspeed-hub v0.0.0-20261207172859-420a9be5be44 h1:TsYP5kkbroZAPR3wj81QfLFTo1iONgEM3ZxbxWhn7fI=
 github.com/openshift/lightspeed-hub v0.0.0-20261207172859-420a9be5be44/go.mod h1:iNs74ZrViA0s7F9owusK5SXLKkbOrLYzTqeiG0YxR5M=
 github.com/pandatix/go-abnf v0.5.5 h1:EXex5KkRQx4Dm6GnpAcQnIMBs9KiK0uf8p/wq+4t9PM=
