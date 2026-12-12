@@ -13,9 +13,9 @@ require (
 	github.com/prometheus/alertmanager v0.35.1
 	github.com/stretchr/testify v1.12.1
 	go.yaml.in/yaml/v4 v4.0.0
-	k8s.io/api v0.37.3
-	k8s.io/apimachinery v0.37.3
-	k8s.io/client-go v0.37.3
+	k8s.io/api v0.37.4
+	k8s.io/apimachinery v0.37.4
+	k8s.io/client-go v0.37.4
 	k8s.io/utils v0.0.0-20261203222508-229abab9d2c4
 	sigs.k8s.io/controller-runtime v0.25.3
 )
