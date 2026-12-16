@@ -8,7 +8,7 @@ require (
 	github.com/go-openapi/strfmt v0.27.5
 	github.com/onsi/ginkgo/v2 v2.36.0
 	github.com/onsi/gomega v1.45.0
-	github.com/openshift/lightspeed-agentic-operator/api v0.0.0-20261208112845-70478d16f7ed
+	github.com/openshift/lightspeed-agentic-operator/api v0.0.0-20261215224139-dd410db79b07
 	github.com/openshift/lightspeed-hub v0.0.0-20261207172859-420a9be5be44
 	github.com/prometheus/alertmanager v0.35.1
 	github.com/stretchr/testify v1.12.1
@@ -77,7 +77,7 @@ require (
 	go.yaml.in/yaml/v2 v2.4.5 // indirect
 	go.yaml.in/yaml/v3 v3.0.6 // indirect
 	golang.org/x/mod v0.43.0 // indirect
-	golang.org/x/net v0.63.0 // indirect
+	golang.org/x/net v0.64.0 // indirect
 	golang.org/x/oauth2 v0.38.0 // indirect
 	golang.org/x/sync v0.25.0 // indirect
 	golang.org/x/sys v0.50.0 // indirect
