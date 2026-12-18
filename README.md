@@ -8,9 +8,8 @@ It also supports on-demand investigations through an authenticated HTTPS API. Se
 
 ### Prerequisites
 
-- Go 1.26+
+- Go 1.27.4 or newer
 - Access to an OpenShift cluster (for deployment)
-- [golangci-lint](https://golangci-lint.run/) (for linting)
 
 ### Build
 
@@ -23,7 +22,7 @@ make build        # outputs ./bin/alerts-adapter
 ```sh
 make test         # run all tests
 make coverage     # generate HTML coverage report
-make lint         # run golangci-lint
+make lint         # install the pinned golangci-lint locally if needed, then run it
 ```
 
 ### Run locally

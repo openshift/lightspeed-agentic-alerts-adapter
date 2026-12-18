@@ -3,8 +3,8 @@
 ## Getting started
 
 1. Fork and clone the repository
-2. Install prerequisites: Go 1.26+, [golangci-lint](https://golangci-lint.run/)
-3. Run `make test` and `make lint` to verify your setup
+2. Install Go 1.27.4 or newer
+3. Run `make test` and `make lint` to verify your setup. `make lint` installs the pinned linter under `bin/` on first use.
 
 ## Development workflow
 
