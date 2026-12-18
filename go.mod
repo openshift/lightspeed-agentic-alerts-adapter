@@ -8,7 +8,7 @@ require (
 	github.com/go-openapi/strfmt v0.28.0
 	github.com/onsi/ginkgo/v2 v2.37.0
 	github.com/onsi/gomega v1.45.0
-	github.com/openshift/lightspeed-agentic-operator/api v0.0.0-20261217025519-b750999c5c04
+	github.com/openshift/lightspeed-agentic-operator/api v0.0.0-20261217221557-8fb4df00e367
 	github.com/openshift/lightspeed-hub v0.0.0-20261207172859-420a9be5be44
 	github.com/prometheus/alertmanager v0.35.1
 	github.com/stretchr/testify v1.12.1
