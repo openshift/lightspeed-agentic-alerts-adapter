@@ -18,7 +18,7 @@ RUN CGO_ENABLED=0 GOFIPS140=certified GOAMD64=v2 GOOS=${TARGETOS:-linux} GOARCH=
 # Verify alerts-adapter targets at most x86-64-v2 (no-op on non-amd64)
 RUN go build -o check-isa-level ./cmd/check-isa-level && ./check-isa-level ./alerts-adapter
 
-FROM registry.access.redhat.com/ubi9-micro:1796881810@sha256:9a20f9b755ac6d976f5259bc482b244d61afc340fd3b435f4465d5b4c7ba6d50
+FROM registry.access.redhat.com/ubi9-micro:1797409696@sha256:1e9b608b3cc00106edbb51b396c9cc4abd7f390b1bec3dbff769afd14ec12d03
 
 LABEL name="openshift-lightspeed/lightspeed-agentic-alerts-adapter-rhel9" \
       cpe="cpe:/a:redhat:openshift_lightspeed:2::el9" \      
