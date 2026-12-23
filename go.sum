@@ -130,8 +130,8 @@ github.com/onsi/ginkgo/v2 v2.37.0 h1:BvjLVnxfyeQIBZDHuKXMpbW/rJWfegBxsGkw7n04mTA
 github.com/onsi/ginkgo/v2 v2.37.0/go.mod h1:kkLpw3y0uKVZHejGixkC77HvXTQt25F6RaUIKHQym4I=
 github.com/onsi/gomega v1.45.0 h1:xpeWdsohlUzRxFUutPre5uxBMq/Nf/P4WjkD652KCsc=
 github.com/onsi/gomega v1.45.0/go.mod h1:vBqSWf+GIMFRzr/kB1YAXm/6xEIPEBSUaxo2FuZUFRo=
-github.com/openshift/lightspeed-agentic-operator/api v0.0.0-20261222090323-80d71eb3d35d h1:QjtkFzNBDBH91qcn57ASLw9iX1Y0STUfocIilNVNxCI=
-github.com/openshift/lightspeed-agentic-operator/api v0.0.0-20261222090323-80d71eb3d35d/go.mod h1:yx5qg/U0IWW4qlpi/XXTbmNivLpshK151gW7pA/lPXw=
+github.com/openshift/lightspeed-agentic-operator/api v0.0.0-20261223021503-ba8e5f3d77a1 h1:FPm55OTMxOfMbGfPFxIUxZJNt9f/i4ONR7nzI88tM9I=
+github.com/openshift/lightspeed-agentic-operator/api v0.0.0-20261223021503-ba8e5f3d77a1/go.mod h1:yx5qg/U0IWW4qlpi/XXTbmNivLpshK151gW7pA/lPXw=
 github.com/openshift/lightspeed-hub v0.0.0-20261207172859-420a9be5be44 h1:TsYP5kkbroZAPR3wj81QfLFTo1iONgEM3ZxbxWhn7fI=
 github.com/openshift/lightspeed-hub v0.0.0-20261207172859-420a9be5be44/go.mod h1:iNs74ZrViA0s7F9owusK5SXLKkbOrLYzTqeiG0YxR5M=
 github.com/pandatix/go-abnf v0.5.5 h1:EXex5KkRQx4Dm6GnpAcQnIMBs9KiK0uf8p/wq+4t9PM=
