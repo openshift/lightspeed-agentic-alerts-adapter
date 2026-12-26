@@ -7,7 +7,7 @@ require (
 	github.com/go-openapi/runtime v0.34.0
 	github.com/go-openapi/strfmt v0.28.0
 	github.com/onsi/ginkgo/v2 v2.37.0
-	github.com/onsi/gomega v1.45.0
+	github.com/onsi/gomega v1.47.3
 	github.com/openshift/lightspeed-agentic-operator/api v0.0.0-20261226014235-b2fd105df2c6
 	github.com/openshift/lightspeed-hub v0.0.0-20261207172859-420a9be5be44
 	github.com/prometheus/alertmanager v0.35.1
