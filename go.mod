@@ -5,7 +5,7 @@ go 1.27.4
 require (
 	github.com/go-logr/logr v1.4.4
 	github.com/go-openapi/runtime v0.35.0
-	github.com/go-openapi/strfmt v0.28.1
+	github.com/go-openapi/strfmt v0.29.0
 	github.com/onsi/ginkgo/v2 v2.37.0
 	github.com/onsi/gomega v1.47.4
 	github.com/openshift/lightspeed-agentic-operator/api v0.0.0-20261226014235-b2fd105df2c6
